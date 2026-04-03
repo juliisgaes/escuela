@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F07A-D6C9-4462-975A-445C9903B476}|Ejercicio 3\\Ejercicio 3.csproj|\\\\tsclient\\home\\documentos\\ejercicio3\\ejercicio 3\\ejercicio 3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F07A-D6C9-4462-975A-445C9903B476}|Ejercicio 3\\Ejercicio 3.csproj|\\\\tsclient\\home\\documentos\\ejercicio3\\ejercicio 3\\ejercicio 3\\ingresaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F07A-D6C9-4462-975A-445C9903B476}|Ejercicio 3\\Ejercicio 3.csproj|\\\\tsclient\\home\\documentos\\ejercicio3\\ejercicio 3\\ejercicio 3\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F07A-D6C9-4462-975A-445C9903B476}|Ejercicio 3\\Ejercicio 3.csproj|\\\\tsclient\\home\\documentos\\ejercicio3\\ejercicio 3\\ejercicio 3\\ingresaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F07A-D6C9-4462-975A-445C9903B476}|Ejercicio 3\\Ejercicio 3.csproj|\\\\tsclient\\home\\documentos\\ejercicio3\\ejercicio 3\\ejercicio 3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\Alumno.cs",
+              "RelativeDocumentMoniker": "Ejercicio 3\\Alumno.cs",
+              "ToolTip": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\Alumno.cs",
+              "RelativeToolTip": "Ejercicio 3\\Alumno.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:56:25.244Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IngresarAlumno.cs",
+              "DocumentMoniker": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\IngresarAlumno.cs",
+              "RelativeDocumentMoniker": "Ejercicio 3\\IngresarAlumno.cs",
+              "ToolTip": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\IngresarAlumno.cs",
+              "RelativeToolTip": "Ejercicio 3\\IngresarAlumno.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:12:54.815Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\Form1.cs",
+              "RelativeDocumentMoniker": "Ejercicio 3\\Form1.cs",
+              "ToolTip": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\Form1.cs",
+              "RelativeToolTip": "Ejercicio 3\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAhwBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:06:53.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IngresarAlumno.cs [Dise\u00F1o]",
+              "DocumentMoniker": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\IngresarAlumno.cs",
+              "RelativeDocumentMoniker": "Ejercicio 3\\IngresarAlumno.cs",
+              "ToolTip": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\IngresarAlumno.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio 3\\IngresarAlumno.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T17:18:09.936Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\Form1.cs",
+              "RelativeDocumentMoniker": "Ejercicio 3\\Form1.cs",
+              "ToolTip": "\\\\tsclient\\home\\Documentos\\ejercicio3\\Ejercicio 3\\Ejercicio 3\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio 3\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:55:49.633Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
